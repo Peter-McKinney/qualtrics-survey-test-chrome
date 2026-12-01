@@ -6,7 +6,7 @@ The goal of this plugin is to provide an easier way to test client intercept sur
 
 ## Store Page:
 
-[Chrome Web Store]()
+[Chrome Extension](https://chromewebstore.google.com/detail/nfnceieipbnngideepffljjcijlojlci?utm_source=item-share-cb)
 
 ## Loading the unpacked plugin locally
 
